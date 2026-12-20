@@ -20,7 +20,7 @@ A tiny ComfyUI custom node that renders **parametric primitive whitebox scenes**
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone git@github.com:pixb/ComfyUI-BlenderWhitebox.git ComfyUI-BlenderWhitebox
+git clone https://github.com/pixb/ComfyUI-BlenderWhitebox.git ComfyUI-BlenderWhitebox
 # or symlink a local checkout:
 # ln -s /path/to/ComfyUI-BlenderWhitebox ComfyUI-BlenderWhitebox
 ```
