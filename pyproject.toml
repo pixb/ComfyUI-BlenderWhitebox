@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-blender-whitebox"
+version = "0.1.0"
+description = "Render parametric whitebox scenes (clay/depth) with headless Blender for ControlNet in ComfyUI"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/pixb/ComfyUI-BlenderWhitebox"
+
+[tool.comfy]
+DisplayName = "ComfyUI-BlenderWhitebox"
+requires-comfyui = ">=0.3.0"
